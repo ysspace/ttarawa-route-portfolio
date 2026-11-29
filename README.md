@@ -4,7 +4,7 @@
 
 [<img src="docs/ttarawa-poster.png?raw=true" width="880" alt="따라와 프로젝트 포스터. 모델과 경로 탐색, PC·모바일 웹 화면">](docs/ttarawa-poster.png)
 
-[발표자료 PDF](docs/ttarawa-presentation.pdf) · [프로젝트 보고서 PDF](docs/ttarawa-project-report.pdf) · [팀 원본 코드](https://github.com/tricia-ha/ttareungil-project)
+[발표자료 PDF](docs/ttarawa-presentation.pdf) · [프로젝트 보고서 PDF](docs/ttarawa-project-report.pdf)
 
 ## 경로 계산에 사용한 데이터
 
@@ -51,7 +51,5 @@
 | [발표자료 PDF](docs/ttarawa-presentation.pdf) | 모델 구조, 검증 결과, 서비스 화면 |
 | [프로젝트 보고서 PDF](docs/ttarawa-project-report.pdf) | 학습·평가 조건과 구현 방식 |
 | [발표 당시 웹 데모 QR](docs/ttarawa-demo-qr.png) | 발표에 사용한 QR 이미지 |
-| [재고 예측 코드](https://github.com/tricia-ha/ttareungil-project/blob/main/src/inventory_service.py) | 도착 시점 재고 확률 추론 모듈 |
-| [팀 원본 저장소](https://github.com/tricia-ha/ttareungil-project) | 전체 소스, 모델, 실행 안내 |
 
 2026 건동홍 학술교류제 · 홍건적(19조) · 김은호, 김형제, 정세민, 최윤서, 하선영
