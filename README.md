@@ -2,9 +2,14 @@
 
 따릉이·버스·지하철·도보를 연결하는 경로 탐색 웹 서비스입니다. 이동시간과 환승 대기시간을 계산하고, **도착 예정 시각에 자전거를 빌릴 수 있을지**도 경로 선택에 반영합니다.
 
-[<img src="docs/ttarawa-poster.png?raw=true" width="880" alt="따라와 프로젝트 포스터. 모델과 경로 탐색, PC·모바일 웹 화면">](docs/ttarawa-poster.png)
+## 발표자료와 보고서
 
-[발표자료 PDF](docs/ttarawa-presentation.pdf) · [프로젝트 보고서 PDF](docs/ttarawa-project-report.pdf) · [소스 코드](code/)
+| 자료 | 볼 수 있는 내용 |
+| --- | --- |
+| **[프로젝트 보고서 PDF](docs/ttarawa-project-report.pdf)** | 2쪽 요약. 이동시간·재고 예측 방법, 평가 조건, 경로 탐색에 적용한 방식 |
+| **[발표자료 PDF](docs/ttarawa-presentation.pdf)** | 모델 검증 그래프, 대중교통과 따릉이 통합 경로 비교, PC·모바일 웹 화면 |
+
+[전체 코드 및 실행 안내](code/README.md) · [재고 예측 코드](code/src/inventory_service.py) · [발표 당시 웹 데모 QR](docs/ttarawa-demo-qr.png) · [포스터 원본](docs/ttarawa-poster.png)
 
 ## 경로 계산에 사용한 데이터
 
@@ -43,15 +48,8 @@
 
 월계역에서 중계역으로 이동하는 사례에서 지하철과 버스를 연결한 경로를 재현했습니다. 같은 출발 조건에서 **1호선 → 따릉이 → 도보**를 이용하는 대안도 제시했습니다. PC·모바일에서는 지도와 경로 카드에서 구간별 이동수단, 소요시간, 대기시간을 확인할 수 있습니다. [경로 비교와 웹 화면](docs/ttarawa-presentation.pdf#page=13)
 
-## 자료와 코드
+## 프로젝트 포스터
 
-| 자료 | 내용 |
-| --- | --- |
-| [포스터 원본](docs/ttarawa-poster.png) | 연구 배경, 모델, 경로 비교, 웹 화면 |
-| [발표자료 PDF](docs/ttarawa-presentation.pdf) | 모델 구조, 검증 결과, 서비스 화면 |
-| [프로젝트 보고서 PDF](docs/ttarawa-project-report.pdf) | 학습·평가 조건과 구현 방식 |
-| [발표 당시 웹 데모 QR](docs/ttarawa-demo-qr.png) | 발표에 사용한 QR 이미지 |
-| [재고 예측 코드](code/src/inventory_service.py) | 현재 재고와 대여·반납률로 도착 시 재고 0대 가능성을 추정 |
-| [전체 소스와 실행 안내](code/README.md) | 웹, 모델·데이터, 설치와 실행 방법 |
+[<img src="docs/ttarawa-poster.png?raw=true" width="880" alt="따라와 프로젝트 포스터. 모델과 경로 탐색, PC·모바일 웹 화면">](docs/ttarawa-poster.png)
 
 2026 건동홍 학술교류제 · 홍건적(19조) · 김은호, 김형제, 정세민, 최윤서, 하선영
